@@ -1,1 +1,5 @@
 output
+_archive
+build.log
+_pdf_chars.log
+__pycache__
