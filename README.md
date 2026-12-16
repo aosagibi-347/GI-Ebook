@@ -63,7 +63,6 @@
 | `weapon-appearance/` | 武器外观 | 7 | |
 | `miliastra-wonderland/` | 千星奇域 | 10 | |
 | `imaginarium-theater/` | 幻想真境剧诗 | 1 | |
-| `地区关系总表.md` | — | 1 | 国 / 大区 / 小地区 / 子地点的层级归属对照 |
 
 ### 二、原有分册的调整
 
