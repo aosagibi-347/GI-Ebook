@@ -16,7 +16,8 @@
         ".\geography-domains",
         ".\miliastra-wonderland",
         ".\imaginarium-theater",
-        ".\genius-invokation"
+        ".\genius-invokation",
+        ".\achievements"
     ),
     [string]$OutputDir = ".\output"
 )
@@ -46,6 +47,7 @@ $TitleMap = @{
     "miliastra-wonderland" = "千星奇域"
     "imaginarium-theater" = "幻想真境剧诗"
     "genius-invokation"   = "七圣召唤"
+    "achievements"         = "成就"
 }
 
 if (-not (Get-Command pandoc -ErrorAction SilentlyContinue)) {
